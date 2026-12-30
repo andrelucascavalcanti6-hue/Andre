@@ -32,3 +32,14 @@ copiar skill-clips                         clipper-gta6
 copiar animated-23d-xavier                 desenho-animado
 copiar skills-rip-agentes/me-entrevista    me-entrevista
 copiar skills-rip-agentes/relatorio-do-mes relatorio-do-mes
+
+baixar kit-top-1-porcento 975f2bcc64bb9949f931e9a2425bbc16225ea4e8
+copiar kit-top-1-porcento/skills/faxina faxina
+copiar kit-top-1-porcento/skills/raio-x raio-x
+# (a skill me-entrevista do kit é igual à instalada acima)
+
+# Estilo de resposta "Enxuto": só fica disponível, não é ligado
+ESTILOS="$(dirname "$DEST")/output-styles"
+mkdir -p "$ESTILOS"
+if [ -e "$ESTILOS/enxuto.md" ]; then echo "já existe, mantido: estilo Enxuto"
+else cp "$TMP/kit-top-1-porcento/output-styles/enxuto.md" "$ESTILOS/"; echo "instalado: estilo Enxuto"; fi
