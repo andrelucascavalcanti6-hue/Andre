@@ -22,9 +22,10 @@ Commit e push na branch de trabalho da sessão são livres. Pull request, merge 
 
 ## O que há no repositório
 - `desenhos/guerra-dos-emus/`: desenho animado "A Guerra dos Emus" (cenas em TypeScript, voz e trilha em Python, geração em `render.sh`).
+- `desenhos/loja-do-espelho/`: desenho 2D "A Loja do Espelho" (cenas em JavaScript/canvas, vozes do ElevenLabs em `voz/`, trilha em Python, geração em `render.sh`).
 - `instalar-skills.sh` e `preparar-nuvem.sh`: instalação das skills e dos programas de vídeo.
 
 ## Decisões do projeto
 Registre aqui as decisões do dono, com data e motivo, para não rediscuti-las.
 
-_Nenhuma registrada ainda._
+- 2026-12-31: ElevenLabs só para as vozes. Imagens, animação, música e efeitos são feitos por código. Motivo: pedido do dono durante a criação de "A Loja do Espelho".
