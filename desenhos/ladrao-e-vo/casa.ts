@@ -1,9 +1,10 @@
 // Cozinha da vó, ladrão, vó e objetos: usados na capa e nas cenas.
 import * as THREE from "three"; import { Bloco, bloco } from "./bloco"; import { NOINK } from "../pisa/ink";
 export const luz = (c: string, e = 0.6) => new THREE.MeshToonMaterial({ color: c, emissive: c, emissiveIntensity: e });
-export const fazLadrao = () => { const b = new Bloco({ pele: "#f2c294", camisa: "#3c3c50", calca: "#323244", tipo: "gorro" }), h = b.cab;
-  bloco(h, 0.74, 0.3, 0.68, "#3c3c50", 0, 0.62, -0.01, 0.12); bloco(h, 0.76, 0.13, 0.7, "#58587a", 0, 0.51, -0.01, 0.045);
-  for (const y of [0.18, 0.5]) bloco(b.corpo, 0.735, 0.09, 0.395, "#e9e6ee", 0, y, 0, 0.02); return b; };
+export const fazLadrao = () => { const b = new Bloco({ pele: "#f2c294", camisa: "#26262f", calca: "#26262f", tipo: "gorro" }), h = b.cab;
+  bloco(h, 0.74, 0.3, 0.68, "#26262f", 0, 0.65, -0.01, 0.12); bloco(h, 0.76, 0.12, 0.7, "#ffffff", 0, 0.55, -0.01, 0.045);
+  for (const y of [0.05, 0.24, 0.43, 0.62]) bloco(b.corpo, 0.735, 0.095, 0.395, "#ffffff", 0, y, 0, 0.02);
+  for (const a of [b.aL, b.aR]) for (const y of [-0.01, -0.21]) bloco(a, 0.325, 0.085, 0.355, "#ffffff", 0, y, 0, 0.02); return b; };
 export const fazVo = () => { const b = new Bloco({ pele: "#f6cfae", camisa: "#8f5fd0", calca: "#8f5fd0", cabelo: "#f3f1f6", tipo: "avo", oculos: true }), c = b.corpo;
   bloco(c, 0.56, 0.5, 0.05, "#fff4e4", 0, 0.34, 0.2, 0.03); bloco(c, 0.76, 0.1, 0.42, "#e8557a", 0, 0.1, 0, 0.03); bloco(c, 0.86, 0.42, 0.56, "#8f5fd0", 0, -0.14, 0, 0.07); bloco(c, 0.6, 0.4, 0.05, "#fff4e4", 0, -0.13, 0.29, 0.03); bloco(c, 0.2, 0.18, 0.04, "#e8557a", 0, 0.4, 0.235, 0.03); for (const s of [-1, 1]) bloco(c, 0.09, 0.66, 0.4, "#fff4e4", s * 0.24, 0.42, 0.004, 0.02); for (let i = 0; i < 9; i++) bloco(c, 0.16, 0.1, 0.1, "#ffffff", -0.28 + i * 0.07, 0.74, 0.17 - Math.abs(i - 4) * 0.012, 0.03); return b; };
 /** bolo de chocolate inteiro num prato, com cobertura escorrendo e morangos */
