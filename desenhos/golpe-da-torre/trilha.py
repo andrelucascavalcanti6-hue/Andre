@@ -147,7 +147,7 @@ carimbo(S(10, 7) - .04, 1.0); carimbo(S(10, 7) + .14, 1.2); poe(fx, S(10, 7) + .
 poe(fx, S(11), baque(), .6); poe(fx, S(11, 7) + .02, caixa(), .4); poe(fx, S(11, 7) + .4, caixa(), .5)
 for j in range(2): poe(fx, S(12) + .18 + j*.36, vup(.2, 1500, 5000), .5)
 carimbo(S(12, 3) + .1, 1.2); poe(fx, S(13, 5), sino(91), .45)
-for a in (.1, .5): poe(fx, FF(13) + a, filt(baque(), 120), 1.3)
+for a in (.1, .5, .9): poe(fx, FF(13) + a, filt(baque(), 120), 1.3)
 for j in range(4): poe(fx, S(14) + .2 + j*.35, caixinha(84 + (0, 4, 7, 12)[j], .8), .28)
 poe(fx, S(14, 7) + .02, caixa(), .6); poe(fx, S(14, 7) + .25, brilhos(7, 79), .35)
 poe(fx, S(15, 3), brilhos(7, 88), .5); [poe(fx, S(15) + j*.35, caixa(), .3) for j in range(3)]

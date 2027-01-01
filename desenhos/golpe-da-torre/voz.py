@@ -5,7 +5,7 @@ import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt
 from faster_whisper import WhisperModel
 os.chdir(os.path.dirname(os.path.abspath(__file__))); os.makedirs('saida', exist_ok=True)
-SR = 48000; FIM = 2.6
+SR = 48000; FIM = 3.3
 ARQ = dict(N='narrador'); RITMO = dict(narrador=1.0)
 # [quem, pausa antes, frase]
 R = json.load(open('roteiro.json'))
