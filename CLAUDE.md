@@ -51,3 +51,4 @@ Registre aqui as decisões do dono, com data e motivo, para não rediscuti-las.
 - 2027-01-01: vídeo do urso cancelado antes de terminar o render. Motivo: pedido do dono. Nada apagado; não retomar sem novo pedido.
 - 2027-01-01: roteiros devem atrair crianças, meia-idade e idosos. Motivo: pedido do dono.
 - 2027-01-01: o primeiro quadro é a capa: boneco cobrindo a tela, cara de susto, com o nome da história escrito grande. Motivo: pedido do dono, seguindo o vídeo do Matheus Celtic.
+- 2027-01-01: letra dos títulos alta e cheia como nos vídeos antigos (Poppins sem achatar, `ScaleY` 100). Motivo: o dono achou estreita a letra achatada da capa da vó.
