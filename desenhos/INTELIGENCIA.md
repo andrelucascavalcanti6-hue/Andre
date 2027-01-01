@@ -7,7 +7,9 @@ Cada afirmação leva uma etiqueta: **[medido]** saiu de medição nossa; **[ofi
 ## 1. O que cada plataforma olha
 - Instagram: tempo assistido, curtidas por alcance e envios por alcance (Mosseri, 2025). [oficial, lido em fonte secundária]
 - YouTube Shorts: "visualizado x deslizado" e porcentagem média assistida; passa de 100% quando a pessoa reassiste. [oficial]
-- TikTok: ainda sem fonte oficial conferida.
+- TikTok: dá a cada vídeo uma nota estimando a chance de a pessoa interagir, com base no que ela assiste, curte e compartilha. [oficial, página de transparência]
+- YouTube: "a plateia é o algoritmo"; priorizar a história, não uma duração ideal (Todd Sherman, 2023). [oficial, lido em fonte secundária]
+- Repetir o vídeo (loop) ajudar na entrega: só blogs afirmam. [hipótese]
 
 ## 2. Medições (`node desenhos/medir-ritmo.js <pasta>`)
 | Vídeo | Duração | Palavras/s | Maior silêncio | 1º corte | Plano médio |
@@ -44,7 +46,7 @@ abstrato; repetição de três com custo crescente; a última cena responde a um
 3. **Cada frase muda a situação.** Se dá para tirar e nada muda, sai.
 4. **Virada a cada 7 a 10 s**, cada uma maior que a anterior.
 5. **Ritmo:** 2,8 a 3,5 palavras/s. Silêncio acima de 0,8 s só uma vez ou duas, e de propósito.
-6. **Duração é a da história.** Nunca esticar com pausa para bater tempo; se faltar, acrescentar acontecimento.
+6. **Duração: 62 a 65 s** (decisão do dono, 2027-01-01: o TikTok só paga vídeo de 1 minuto ou mais, segundo guias; página oficial não confirmada). Preencher com acontecimento, nunca com pausa.
 7. **Final:** responde à pergunta do começo, traz surpresa e termina até 2 s depois da última fala, salvo se houver piada visual.
 8. **Compartilhar:** ter uma frase que a pessoa mandaria para alguém específico.
 9. **História real:** conferir em fontes, dizer o que diverge, não inventar fala como se fosse citação.
