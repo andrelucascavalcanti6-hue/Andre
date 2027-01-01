@@ -6,7 +6,7 @@ Repositório público: não pôr aqui números do canal nem dados pessoais.
 A Guerra dos Emus · A Loja do Espelho · O Velho do Interfone · O Golpe da Torre · A Cadeira Voadora · Quem Está do Seu Lado? (3D, com legenda)
 
 ## Em andamento
-- **E se seu vô entrasse no seu jogo?** (`vo-no-jogo/`, estilo blocos): roteiro e amostra de 4 quadros prontos; falta o sim do dono e a voz. Depois: cenas completas, trilha, render.
+- **E se seu vô entrasse no seu jogo?** (`vo-no-jogo/`, estilo blocos): roteiro, capa e intro de 11 s sem voz (`render-intro.sh`) prontos; falta o sim do dono e a voz. Depois: cenas completas, trilha, render.
 
 ## Parados
 - **O Soldado de Quatro Patas** (`urso-soldado/`): cancelado pelo dono em 2027-01-01 antes do fim do render. Voz e cenas guardadas.

@@ -4,8 +4,16 @@ import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeom
 import { toon, faceTex, type Face } from "./chars";
 import { NOINK } from "../pisa/ink";
 export const bloco = (p: THREE.Object3D, w: number, h: number, d: number, cor: string | THREE.Material, x = 0, y = 0, z = 0, r = 0.05) => { const m = new THREE.Mesh(new RoundedBoxGeometry(w, h, d, 4, Math.min(r, w / 2.1, h / 2.1, d / 2.1)), typeof cor === "string" ? toon(cor) : cor); m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; p.add(m); return m; };
+/** cara de susto exagerada: olhos enormes e boca aberta com dentes */
+let SUSTO: THREE.CanvasTexture | null = null;
+const susto = () => { if (SUSTO) return SUSTO; const cv = document.createElement("canvas"); cv.width = cv.height = 1024; const g = cv.getContext("2d")!; g.translate(0, 20); g.scale(2, 1.72); g.lineCap = g.lineJoin = "round"; g.strokeStyle = "#241726"; g.lineWidth = 11;
+  for (const [x, r] of [[166, 74], [346, 82]]) { g.fillStyle = "#ffffff"; g.beginPath(); g.ellipse(x, 196, r, r * 1.14, 0, 0, 7); g.fill(); g.stroke(); g.fillStyle = "#241726"; g.beginPath(); g.arc(x + (256 - x) * 0.14, 204, 21, 0, 7); g.fill(); g.fillStyle = "#fff"; g.beginPath(); g.arc(x + (256 - x) * 0.14 + 7, 196, 7, 0, 7); g.fill(); }
+  g.lineWidth = 19; for (const s of [-1, 1]) { g.beginPath(); g.moveTo(256 + s * 148, 92); g.lineTo(256 + s * 54, 58); g.stroke(); } g.lineWidth = 11;
+  const boca = () => { g.beginPath(); g.moveTo(166, 338); g.quadraticCurveTo(256, 286, 346, 338); g.quadraticCurveTo(378, 486, 256, 490); g.quadraticCurveTo(134, 486, 166, 338); g.closePath(); }; boca(); g.fillStyle = "#4a1024"; g.fill(); g.save(); g.clip(); g.fillStyle = "#ffffff"; g.fillRect(150, 290, 212, 58); g.fillStyle = "#f0606e"; g.beginPath(); g.ellipse(256, 490, 76, 52, 0, 0, 7); g.fill(); g.restore(); boca(); g.stroke();
+  g.fillStyle = "#6fc8f8"; g.lineWidth = 7; g.strokeStyle = "#2f86c0"; for (const [x, y] of [[54, 210], [462, 176]]) { g.beginPath(); g.moveTo(x, y - 46); g.quadraticCurveTo(x + 32, y + 12, x, y + 20); g.quadraticCurveTo(x - 32, y + 12, x, y - 46); g.fill(); g.stroke(); }
+  SUSTO = new THREE.CanvasTexture(cv); SUSTO.colorSpace = THREE.SRGBColorSpace; SUSTO.anisotropy = 8; return SUSTO; };
 export type Visual = { pele: string; camisa: string; calca: string; cabelo?: string; tipo?: "curto" | "topete" | "vo" | "longo"; oculos?: boolean; bigode?: boolean; suspensorio?: boolean; listra?: string; bone?: string };
-export type PoseB = { t?: number; anda?: number; bracoL?: number; bracoR?: number; abreL?: number; abreR?: number; senta?: number; cara?: Face; vira?: number; nod?: number; tilt?: number; lean?: number; blink?: number; mouth?: number };
+export type PoseB = { t?: number; anda?: number; bracoL?: number; bracoR?: number; abreL?: number; abreR?: number; senta?: number; cara?: Face | "susto"; vira?: number; nod?: number; tilt?: number; lean?: number; blink?: number; mouth?: number };
 export class Bloco {
   root = new THREE.Group(); corpo = new THREE.Group(); cab = new THREE.Group(); aL = new THREE.Group(); aR = new THREE.Group(); pL = new THREE.Group(); pR = new THREE.Group(); mao = new THREE.Group(); rosto: THREE.MeshBasicMaterial;
   constructor(public v: Visual) {
@@ -26,6 +34,6 @@ export class Bloco {
     this.pL.rotation.x = -a - s * 1.5; this.pR.rotation.x = a - s * 1.5; this.aL.rotation.set(a - (p.bracoL ?? 0), 0, -(p.abreL ?? 0.05)); this.aR.rotation.set(-a - (p.bracoR ?? 0), 0, p.abreR ?? 0.05);
     this.corpo.position.y = 0.72 + (p.anda === undefined ? Math.sin(t * 2.6) * 0.008 : Math.abs(Math.cos(p.anda * Math.PI * 2)) * 0.06); this.corpo.rotation.x = p.lean ?? 0;
     this.cab.rotation.set(p.nod ?? 0, p.vira ?? 0, (p.tilt ?? 0) + Math.sin(t * 1.7) * 0.02);
-    this.rosto.map = faceTex(p.cara ?? "smile", !!this.v.bigode, p.blink ?? 0, Math.round((p.mouth ?? 0) * 3) / 3, !!this.v.oculos, this.v.tipo === "vo");
+    this.rosto.map = p.cara === "susto" ? susto() : faceTex(p.cara ?? "smile", !!this.v.bigode, p.blink ?? 0, Math.round((p.mouth ?? 0) * 3) / 3, !!this.v.oculos, this.v.tipo === "vo");
   }
 }

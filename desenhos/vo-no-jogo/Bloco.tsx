@@ -8,7 +8,7 @@ import { BlendFunction, BloomEffect, EffectComposer, EffectPass, RenderPass, Ton
 import { InkPass, noInkFallback } from "../pisa/ink";
 import { LensBlur } from "./lensblur-rapido";
 import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "../pisa/grade";
-import { Mundo, TOTAL, cenaEm, FLASHES } from "./amostra";
+import { Mundo, TOTAL, cenaEm, FLASHES } from "./intro";
 export const BLOCO_FRAMES = TOTAL;
 const makeBloom = () => {
   const b = new BloomEffect({ blendFunction: BlendFunction.ADD, intensity: 0.5, luminanceThreshold: 1.0, luminanceSmoothing: 0.2, mipmapBlur: true, levels: 6, radius: 0.6 });

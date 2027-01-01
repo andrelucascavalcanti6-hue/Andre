@@ -151,7 +151,7 @@ Postar mais do mesmo não destrava. Testado primeiro em `urso-soldado`: rosto e 
 - YouTube: vídeo declarado "para crianças" perde comentários e anúncio personalizado. [oficial, lido em resumo de busca] A declaração tem de ser verdadeira: avaliar cada vídeo. O "Comenta ..." não funciona nos que forem para crianças.
 - Marca: bonecos próprios, sem logotipo do Roblox e sem parecer oficial.
 - Não copiar os temas dele (mãe, pai, vó escondida); usar a estrutura.
-- Referência do dono: "tudo o que você sonha se torna real - animação roblox" (Levin), 2,58 milhões de views em 2027-01-01. Vídeo não assistido (YouTube pede login): só título, descrição e número.
+- Referência do dono: "tudo o que você sonha se torna real - animação roblox" (Levin), 2,58 milhões de views em 2027-01-01. Vídeo não assistido (YouTube pede login). Nas 3 imagens públicas: cara de susto muito exagerada, monstro logo atrás do boneco, legenda branca de uma palavra em maiúsculas no meio da tela, cada cena num lugar e numa cor.
 
 ## 7. Aprendizados por resultado real
 Nenhum confirmado ainda (precisa repetir em 3 vídeos). Em observação, com 3 vídeos no Instagram:

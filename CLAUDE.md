@@ -48,3 +48,4 @@ Registre aqui as decisões do dono, com data e motivo, para não rediscuti-las.
 - 2027-01-01: a partir de agora, vídeos no estilo Roblox. Motivo: o dono vê que estão viralizando mais. Bonecos de bloco próprios, feitos por código; sem logotipo nem aparência de parceria oficial.
 - 2027-01-01: vídeo do urso cancelado antes de terminar o render. Motivo: pedido do dono. Nada apagado; não retomar sem novo pedido.
 - 2027-01-01: roteiros devem atrair crianças, meia-idade e idosos. Motivo: pedido do dono.
+- 2027-01-01: o primeiro quadro é a capa: boneco cobrindo a tela, cara de susto, com o nome da história escrito grande. Motivo: pedido do dono, seguindo o vídeo do Matheus Celtic.
