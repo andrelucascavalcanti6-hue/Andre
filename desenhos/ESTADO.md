@@ -11,6 +11,8 @@ A Guerra dos Emus · A Loja do Espelho · O Velho do Interfone · O Golpe da Tor
   - Falta: conferir o vídeo final (som, tela preta, congelamento, fala, legenda) e enviar ao dono.
   - Postagem: título "O soldado que era um urso 🐻"; legenda "Mande para aquele amigo que nunca largou você."; comentário fixado "Comenta URSO se você não conhecia essa história 🐻"
 
+- **O Fazendeiro de Bota** (`fazendeiro-corredor/`): roteiro pronto (Cliff Young, 1983), aguardando o sim do dono e a escolha da voz. Abrir as fontes de `FATOS.md` antes de gravar.
+
 ## Depende do dono
 - Gráfico de retenção da Cadeira Voadora e prints de cada vídeo com 24 h e 48 h.
 - Tornar o repositório privado, se quiser guardar nele os resultados do canal (hoje só existem na máquina da sessão).
