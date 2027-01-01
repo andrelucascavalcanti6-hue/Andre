@@ -1,0 +1,4 @@
+// node folha-rostos.mjs : folha com todas as expressões → saida/rostos.jpg
+import { createRequire } from "node:module"; import { writeFileSync } from "node:fs"; import { L, V, pinta } from "./rosto.ts";
+const { createCanvas } = createRequire(new URL("../loja-do-espelho/desenho.js", import.meta.url))("@napi-rs/canvas"); const T = 250, n = 7, A = [...Object.entries(L).map((x) => [...x, false]), ...Object.entries(V).map((x) => [...x, true])], c = createCanvas(T * n, (T + 24) * Math.ceil(A.length / n)), g = c.getContext("2d"); g.fillStyle = "#f2c294"; g.fillRect(0, 0, 9999, 9999);
+A.forEach(([k, r, v], i) => { const q = createCanvas(1024, 1024); pinta(q.getContext("2d"), r, v); const x = (i % n) * T, y = Math.floor(i / n) * (T + 24); g.drawImage(q, x, y, T, T); g.fillStyle = "#222"; g.font = "18px sans-serif"; g.fillText((v ? "vó " : "") + k, x + 8, y + T + 14); }); writeFileSync("saida/rostos.jpg", c.toBuffer("image/jpeg", 88));
