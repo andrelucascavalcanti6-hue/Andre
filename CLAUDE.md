@@ -26,6 +26,7 @@ Commit e push na branch de trabalho da sessão são livres. Pull request, merge 
 - `desenhos/velho-do-interfone/`: desenho 2D "O Velho do Interfone" (mesmo motor de desenho de `loja-do-espelho/desenho.js`; geração em `render.sh`).
 - `desenhos/golpe-da-torre/`: desenho 2D "O Golpe da Torre", história real de Victor Lustig (mesmo motor de `loja-do-espelho/desenho.js`; geração em `render.sh`).
 - `desenhos/cadeira-voadora/`: desenho 2D "A Cadeira Voadora", história real de Larry Walters (mesmo motor de `loja-do-espelho/desenho.js`; geração em `render.sh`).
+- `desenhos/trem-das-criancas/`: desenho 3D "Quem Está do Seu Lado?", história real de Nicholas Winton (three.js + Remotion, sobre o projeto da skill `desenho-animado`; geração em `render.sh`).
 - `desenhos/INTELIGENCIA.md`: base de conhecimento de retenção e roteiro; `desenhos/medir-ritmo.js` mede o ritmo de um desenho.
 - `instalar-skills.sh` e `preparar-nuvem.sh`: instalação das skills e dos programas de vídeo.
 
