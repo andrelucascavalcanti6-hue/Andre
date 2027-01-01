@@ -8,7 +8,7 @@ A Guerra dos Emus · A Loja do Espelho · O Velho do Interfone · O Golpe da Tor
 ## Em andamento
 - **E se seu vô entrasse no seu jogo?** (`vo-no-jogo/`, estilo blocos): roteiro, capa e intro de 11 s sem voz (`render-intro.sh`) prontos; falta o sim do dono e a voz. Depois: cenas completas, trilha, render.
 
-- **E se um ladrão entrasse na casa da sua vó?** (`ladrao-e-vo/`, estilo blocos, inventada): roteiro pronto; falta o sim do dono, a voz, a capa e as cenas.
+- **E se um ladrão entrasse na casa da sua vó?** (`ladrao-e-vo/`, estilo blocos, inventada): roteiro pronto; voz do Gustavo gravada (63,4 s) e capa pronta (`capa.sh`), capa aguardando o dono; faltam cenas, trilha e render.
 
 ## Parados
 - **O ladrão que escolheu a moça errada** (`ladrao-errado/`, estilo blocos, história real de Polyana Viana): roteiro, capa e 2 cenas de amostra prontos; parado: o dono não quer casos reais. Abrir as fontes de `FATOS.md` antes de gravar.

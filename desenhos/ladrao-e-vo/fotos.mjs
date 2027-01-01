@@ -1,0 +1,6 @@
+// node fotos.mjs prefixo quadro,quadro [escala] : fotos de conferência, 3 por vez
+import { createRequire } from "node:module"; import os from "node:os"; console.warn = () => {}; const P = os.homedir() + "/desenho-animado";
+const { renderStill, selectComposition, openBrowser } = createRequire(P + "/x.js")("@remotion/renderer");
+const [pre, fs, esc = "0.35"] = process.argv.slice(2), serveUrl = P + "/out/pacote-ladraovo", browserExecutable = "/opt/pw-browsers/chromium", chromiumOptions = { gl: "angle" }, inputProps = {};
+const q = fs.split(",").map(Number); const composition = await selectComposition({ serveUrl, id: "Bloco", browserExecutable, chromiumOptions, inputProps });
+await Promise.all([0, 1, 2].map(async () => { const puppeteerInstance = await openBrowser("chrome", { browserExecutable, chromiumOptions }); while (q.length) { const f = q.shift(), t = Date.now(); await renderStill({ composition, serveUrl, frame: f, output: `${pre}${String(f).padStart(4, "0")}.jpg`, imageFormat: "jpeg", scale: +esc, inputProps, puppeteerInstance, chromiumOptions, timeoutInMilliseconds: 180000, logLevel: "error", onBrowserLog: (l) => l.type === "error" && console.log(l.text.slice(0, 400)) }); console.log(f, Date.now() - t); } await puppeteerInstance.close({ silent: true }); }));

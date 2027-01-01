@@ -1,0 +1,11 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: T,Poppins,150,&H00FFFFFF,&H00FFFFFF,&H00261724,&H80261724,-1,0,0,0,100,84,0,0,1,15,6,8,20,20,36,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:00.00,0:00:02.00,T,,0,0,0,,{\c&H00FFFFFF&}E SE UM {\c&H0023D2FF&}LADRÃO\N{\c&H00FFFFFF&}ENTRASSE NA\NCASA DA SUA {\c&H0023D2FF&}VÓ?

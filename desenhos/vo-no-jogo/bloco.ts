@@ -12,7 +12,7 @@ const susto = () => { if (SUSTO) return SUSTO; const cv = document.createElement
   const boca = () => { g.beginPath(); g.moveTo(166, 338); g.quadraticCurveTo(256, 286, 346, 338); g.quadraticCurveTo(378, 486, 256, 490); g.quadraticCurveTo(134, 486, 166, 338); g.closePath(); }; boca(); g.fillStyle = "#4a1024"; g.fill(); g.save(); g.clip(); g.fillStyle = "#ffffff"; g.fillRect(150, 290, 212, 58); g.fillStyle = "#f0606e"; g.beginPath(); g.ellipse(256, 490, 76, 52, 0, 0, 7); g.fill(); g.restore(); boca(); g.stroke();
   g.fillStyle = "#6fc8f8"; g.lineWidth = 7; g.strokeStyle = "#2f86c0"; for (const [x, y] of [[54, 210], [462, 176]]) { g.beginPath(); g.moveTo(x, y - 46); g.quadraticCurveTo(x + 32, y + 12, x, y + 20); g.quadraticCurveTo(x - 32, y + 12, x, y - 46); g.fill(); g.stroke(); }
   SUSTO = new THREE.CanvasTexture(cv); SUSTO.colorSpace = THREE.SRGBColorSpace; SUSTO.anisotropy = 8; return SUSTO; };
-export type Visual = { pele: string; camisa: string; calca: string; cabelo?: string; tipo?: "curto" | "topete" | "vo" | "longo"; oculos?: boolean; bigode?: boolean; suspensorio?: boolean; listra?: string; bone?: string };
+export type Visual = { pele: string; camisa: string; calca: string; cabelo?: string; tipo?: "curto" | "topete" | "vo" | "longo" | "avo" | "gorro"; oculos?: boolean; bigode?: boolean; suspensorio?: boolean; listra?: string; bone?: string };
 export type PoseB = { t?: number; anda?: number; bracoL?: number; bracoR?: number; abreL?: number; abreR?: number; senta?: number; cara?: Face | "susto"; vira?: number; nod?: number; tilt?: number; lean?: number; blink?: number; mouth?: number };
 export class Bloco {
   root = new THREE.Group(); corpo = new THREE.Group(); cab = new THREE.Group(); aL = new THREE.Group(); aR = new THREE.Group(); pL = new THREE.Group(); pR = new THREE.Group(); mao = new THREE.Group(); rosto: THREE.MeshBasicMaterial;
@@ -26,7 +26,8 @@ export class Bloco {
     this.rosto = new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false }); const f = new THREE.Mesh(new THREE.PlaneGeometry(0.6, 0.6), this.rosto); f.position.set(0, 0.27, 0.296); f.layers.set(NOINK); f.renderOrder = 2; h.add(f);
     const k = v.cabelo ?? "#4a2c1c";
     if (v.tipo === "vo") { for (const s of [-1, 1]) bloco(h, 0.12, 0.3, 0.46, k, s * 0.325, 0.3, -0.06, 0.05); bloco(h, 0.66, 0.32, 0.12, k, 0, 0.3, -0.27, 0.05); for (const s of [-1, 1]) bloco(h, 0.2, 0.06, 0.06, k, s * 0.14, 0.44, 0.3, 0.025).rotation.z = -s * 0.12; bloco(h, 0.34, 0.09, 0.07, k, 0, 0.165, 0.3, 0.035); bloco(h, 0.1, 0.1, 0.08, v.pele, 0, 0.24, 0.31, 0.04); }
-    else { bloco(h, 0.7, 0.2, 0.64, k, 0, 0.56, -0.02, 0.08); bloco(h, 0.7, 0.36, 0.16, k, 0, 0.4, -0.27, 0.06); for (const s of [-1, 1]) bloco(h, 0.09, v.tipo === "longo" ? 0.6 : 0.24, 0.42, k, s * 0.33, v.tipo === "longo" ? 0.26 : 0.46, -0.06, 0.04); for (let i = 0; i < 4; i++) bloco(h, 0.18, 0.15, 0.1, k, -0.24 + i * 0.16, 0.51 + (i % 2) * 0.03, 0.29, 0.04).rotation.z = 0.2 - i * 0.12; if (v.tipo === "topete") for (let i = 0; i < 3; i++) bloco(h, 0.2, 0.22, 0.28, k, -0.16 + i * 0.16, 0.7, 0.08, 0.05).rotation.z = 0.3 - i * 0.3; }
+    else if (v.tipo === "avo") { bloco(h, 0.7, 0.2, 0.64, k, 0, 0.57, -0.02, 0.09); bloco(h, 0.7, 0.44, 0.16, k, 0, 0.38, -0.27, 0.07); for (const s of [-1, 1]) { bloco(h, 0.1, 0.34, 0.44, k, s * 0.335, 0.42, -0.06, 0.05); bloco(h, 0.34, 0.13, 0.1, k, s * 0.17, 0.53, 0.29, 0.05).rotation.z = -s * 0.22; bloco(h, 0.07, 0.07, 0.07, "#ffe9a8", s * 0.34, 0.17, 0.08, 0.03); } bloco(h, 0.36, 0.28, 0.34, k, 0, 0.78, -0.06, 0.13); bloco(h, 0.2, 0.08, 0.36, "#e8557a", 0, 0.68, -0.05, 0.03); }
+    else if (v.tipo !== "gorro") { bloco(h, 0.7, 0.2, 0.64, k, 0, 0.56, -0.02, 0.08); bloco(h, 0.7, 0.36, 0.16, k, 0, 0.4, -0.27, 0.06); for (const s of [-1, 1]) bloco(h, 0.09, v.tipo === "longo" ? 0.6 : 0.24, 0.42, k, s * 0.33, v.tipo === "longo" ? 0.26 : 0.46, -0.06, 0.04); for (let i = 0; i < 4; i++) bloco(h, 0.18, 0.15, 0.1, k, -0.24 + i * 0.16, 0.51 + (i % 2) * 0.03, 0.29, 0.04).rotation.z = 0.2 - i * 0.12; if (v.tipo === "topete") for (let i = 0; i < 3; i++) bloco(h, 0.2, 0.22, 0.28, k, -0.16 + i * 0.16, 0.7, 0.08, 0.05).rotation.z = 0.3 - i * 0.3; }
     if (v.bone) { bloco(h, 0.72, 0.2, 0.66, v.bone, 0, 0.62, -0.01, 0.08); bloco(h, 0.6, 0.05, 0.3, v.bone, 0, 0.55, 0.42, 0.02); }
   }
   pose(p: PoseB) {
@@ -34,6 +35,6 @@ export class Bloco {
     this.pL.rotation.x = -a - s * 1.5; this.pR.rotation.x = a - s * 1.5; this.aL.rotation.set(a - (p.bracoL ?? 0), 0, -(p.abreL ?? 0.05)); this.aR.rotation.set(-a - (p.bracoR ?? 0), 0, p.abreR ?? 0.05);
     this.corpo.position.y = 0.72 + (p.anda === undefined ? Math.sin(t * 2.6) * 0.008 : Math.abs(Math.cos(p.anda * Math.PI * 2)) * 0.06); this.corpo.rotation.x = p.lean ?? 0;
     this.cab.rotation.set(p.nod ?? 0, p.vira ?? 0, (p.tilt ?? 0) + Math.sin(t * 1.7) * 0.02);
-    this.rosto.map = p.cara === "susto" ? susto() : faceTex(p.cara ?? "smile", !!this.v.bigode, p.blink ?? 0, Math.round((p.mouth ?? 0) * 3) / 3, !!this.v.oculos, this.v.tipo === "vo");
+    this.rosto.map = p.cara === "susto" ? susto() : faceTex(p.cara ?? "smile", !!this.v.bigode, p.blink ?? 0, Math.round((p.mouth ?? 0) * 3) / 3, !!this.v.oculos, this.v.tipo === "vo" || this.v.tipo === "avo");
   }
 }
