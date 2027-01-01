@@ -111,6 +111,9 @@ function cabeloFrente(o) {
   if (h === 'boina') { G.ctx.translate(0, -22); for (const d of [-1, 1]) el(d * 108, CY - 26, 18, 30, '#eceaf2', TINTA); curva([['M', -128, CY - 52], ['C', -160, CY - 160, 130, CY - 178, 132, CY - 58], ['Q', 0, CY - 92, -128, CY - 52], ['Z']], f, TINTA); curva([['M', -20, CY - 78], ['Q', 90, CY - 84, 158, CY - 44], ['Q', 70, CY - 44, -20, CY - 60], ['Z']], sombra(f, -.2), TINTA); el(0, CY - 142, 11, 8, f, TINTA); G.ctx.translate(0, 22); }
   if (h === 'dona') { calota(f, -30); brilho(58, CY - 172, 30, '#ffd23f', .3); curva([['M', -60, CY - 88], ['Q', 0, CY - 112, 60, CY - 88]], null, c2, 6); }
   if (h === 'curto') { calota(f, -38); }
+  if (h === 'topete') { calota(f, -40); curva([['M', -66, CY - 104], ['C', -70, CY - 176, 0, CY - 208, 62, CY - 176], ['C', 84, CY - 160, 62, CY - 136, 40, CY - 146], ['C', 52, CY - 116, 20, CY - 92, -10, CY - 92], ['Z']], f, TINTA); curva([['M', -38, CY - 118], ['C', -36, CY - 160, 8, CY - 176, 44, CY - 166]], null, c2, 7); }
+  if (h === 'lados') for (const d of [-1, 1]) { el(d * 112, CY - 34, 24, 36, f, TINTA); el(d * 104, CY - 62, 18, 22, f, TINTA); }
+  if (h === 'touca') { curva([['M', -118, CY - 54], ['C', -110, CY - 190, 40, CY - 250, 150, CY - 180], ['C', 190, CY - 150, 196, CY - 90, 190, CY - 50], ['C', 160, CY - 110, 130, CY - 120, 118, CY - 54], ['Z']], f, TINTA); el(190, CY - 40, 26, 26, '#ffffff', TINTA); for (const [x, y] of [[-40, -130], [40, -160], [110, -150]]) brilho(x, CY + y, 24, '#fff6df', x); rr(-130, CY - 82, 260, 42, 21, '#ffffff', TINTA); }
   if (h === 'coque') { el(0, CY - 140, 46, 40, f, TINTA); calota(f, -34); }
   if (h === 'carteiro') { calota('#5b3a26', -34); curva([['M', -118, CY - 58], ['C', -128, CY - 160, 128, CY - 160, 118, CY - 58], ['Z']], '#2f6fd0', TINTA); curva([['M', -120, CY - 62], ['Q', 0, CY - 92, 120, CY - 62], ['Q', 0, CY - 20, -120, CY - 62], ['Z']], '#1f4c96', TINTA); rr(-24, CY - 124, 48, 32, 4, '#ffffff', TINTA, 4); }
   if (h === 'bombeiro') { curva([['M', -116, CY - 48], ['C', -130, CY - 180, 130, CY - 180, 116, CY - 48], ['Z']], '#e2483d', TINTA); rr(-150, CY - 66, 300, 30, 15, '#c4342c', TINTA); el(0, CY - 104, 26, 28, '#ffd23f', TINTA); }
@@ -140,6 +143,11 @@ function cabeca(o) {
   else for (const d of [-1, 1]) curva([['M', d * 24, sy - sb * 16], ['Q', d * 48, sy - 14, d * 74, sy + sb * 12]], null, o.corSobr2 || cs, G.lw * (o.finas ? .9 : 1.35));
   if (o.nariz) el(0, CY + 26, 26 * o.nariz, 20 * o.nariz, sombra(o.pele, -.06), TINTA); else curva([['M', -9, CY + 24], ['Q', 0, CY + 34, 10, CY + 24]], null, sombra(o.pele, -.35), G.lw * .8);
   boca(o);
+  if (o.rugas) { for (const d of [-1, 1]) { curva([['M', d * 84, CY - 2], ['L', d * 100, CY - 10]], null, sombra(o.pele, -.3), 4); curva([['M', d * 84, CY + 10], ['L', d * 100, CY + 12]], null, sombra(o.pele, -.3), 4); curva([['M', d * 62, CY + 26], ['Q', d * 70, CY + 48, d * 60, CY + 66]], null, sombra(o.pele, -.3), 4); } curva([['M', -36, CY - 76], ['Q', 0, CY - 84, 36, CY - 76]], null, sombra(o.pele, -.3), 4); }
+  if (o.pinta) el(-66, CY + 56, 8, 8, '#4a2a20', null);
+  if (o.cavanhaque) curva([['M', -20, CY + 100], ['Q', 0, CY + 92, 20, CY + 100], ['Q', 26, CY + 140, -6, CY + 168], ['Q', 2, CY + 140, -20, CY + 100], ['Z']], o.cavanhaque, TINTA);
+  if (o.brinco) for (const d of [-1, 1]) el(d * 128, CY + 50, 15, 15, null, '#d98a1a', 9);
+  if (o.oculos) { for (const d of [-1, 1]) el(d * 47, CY - 8, 43, 43, 'rgba(255,255,255,.12)', '#5b3a26', 7); linha(-6, CY - 10, 6, CY - 10, '#5b3a26', 7); }
   if (o.bigode) em(o.bigX || 0, CY + 42 + (o.bigY || 0), 1, () => curva([['M', 0, -8], ['C', -30, -28, -64, -4, -80, 12], ['C', -50, 26, -16, 20, 0, 8], ['C', 16, 20, 50, 26, 80, 12], ['C', 64, -4, 30, -28, 0, -8], ['Z']], o.bigode, TINTA), o.bigR || 0);
   if (o.oculo) { el(47, CY - 8, 42, 42, 'rgba(255,255,255,.12)', '#d9a52b', 8); curva([['M', 86, CY + 8], ['Q', 122, CY + 70, 104, CY + 130]], null, '#d9a52b', 4); }
   if (o.lagrima) { const k = o.lagrima; curva([['M', 56, CY + 28 + k * 30], ['Q', 42, CY + 54 + k * 30, 56, CY + 58 + k * 30], ['Q', 70, CY + 54 + k * 30, 56, CY + 28 + k * 30], ['Z']], '#9fdcff', TINTA, 4); }
