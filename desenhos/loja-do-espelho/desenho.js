@@ -175,7 +175,7 @@ function boneco(x, y, s, o) {
     if (!o.semSombra) alfa(.18, () => el(0, 2, 130, 20, '#1d1730', null));
     G.ctx.translate(0, salto + (o.pulo || 0));
     // pernas
-    if (!o.vestidoLongo) for (const d of [-1, 1]) { const w = p !== undefined ? Math.sin(p + (d > 0 ? Math.PI : 0)) : 0, px = d * 38 + w * 34, py = -18 - Math.max(0, w) * 26;
+    if (!o.vestidoLongo && !o.semPernas) for (const d of [-1, 1]) { const w = p !== undefined ? Math.sin(p + (d > 0 ? Math.PI : 0)) : 0, px = d * 38 + w * 34, py = -18 - Math.max(0, w) * 26;
       membro(d * 36, -210, px, py - 14, 46, o.short ? o.pele : o.calca); if (o.short) membro(d * 36, -212, d * 38, -140, 58, o.calca);
       if (o.descalco) el(px + (o.costas ? 0 : d * 6), py + 4, 34, 17, o.pele, TINTA); else { rr(px - 34 + (o.costas ? 0 : d * 6), py - 12, 68, 32, 15, o.sapato || '#ff8f8f', TINTA); rr(px - 30 + (o.costas ? 0 : d * 6), py + 9, 60, 9, 4, '#ffffff', null); } }
     G.ctx.translate(0, bal);
