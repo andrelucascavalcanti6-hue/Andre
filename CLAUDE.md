@@ -24,6 +24,7 @@ Commit e push na branch de trabalho da sessão são livres. Pull request, merge 
 - `desenhos/guerra-dos-emus/`: desenho animado "A Guerra dos Emus" (cenas em TypeScript, voz e trilha em Python, geração em `render.sh`).
 - `desenhos/loja-do-espelho/`: desenho 2D "A Loja do Espelho" (cenas em JavaScript/canvas, vozes do ElevenLabs em `voz/`, trilha em Python, geração em `render.sh`).
 - `desenhos/velho-do-interfone/`: desenho 2D "O Velho do Interfone" (mesmo motor de desenho de `loja-do-espelho/desenho.js`; geração em `render.sh`).
+- `desenhos/golpe-da-torre/`: desenho 2D "O Golpe da Torre", história real de Victor Lustig (mesmo motor de `loja-do-espelho/desenho.js`; geração em `render.sh`).
 - `instalar-skills.sh` e `preparar-nuvem.sh`: instalação das skills e dos programas de vídeo.
 
 ## Decisões do projeto
