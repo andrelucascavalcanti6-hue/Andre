@@ -8,6 +8,8 @@ A Guerra dos Emus · A Loja do Espelho · O Velho do Interfone · O Golpe da Tor
 ## Em andamento
 - **E se seu vô entrasse no seu jogo?** (`vo-no-jogo/`, estilo blocos): roteiro, capa e intro de 11 s sem voz (`render-intro.sh`) prontos; falta o sim do dono e a voz. Depois: cenas completas, trilha, render.
 
+- **O ladrão que escolheu a moça errada** (`ladrao-errado/`, estilo blocos, história real de Polyana Viana): roteiro, capa e 2 cenas de amostra prontos; falta o sim do dono e a voz. Abrir as fontes de `FATOS.md` antes de gravar.
+
 ## Parados
 - **O Soldado de Quatro Patas** (`urso-soldado/`): cancelado pelo dono em 2027-01-01 antes do fim do render. Voz e cenas guardadas.
 - **O Fazendeiro de Bota** (`fazendeiro-corredor/`): roteiro pronto, sem voz. Abrir as fontes de `FATOS.md` antes de gravar.

@@ -153,6 +153,8 @@ Postar mais do mesmo não destrava. Testado primeiro em `urso-soldado`: rosto e 
 - Não copiar os temas dele (mãe, pai, vó escondida); usar a estrutura.
 - Referência do dono: "tudo o que você sonha se torna real - animação roblox" (Levin), 2,58 milhões de views em 2027-01-01. Vídeo não assistido (YouTube pede login). Nas 3 imagens públicas: cara de susto muito exagerada, monstro logo atrás do boneco, legenda branca de uma palavra em maiúsculas no meio da tela, cada cena num lugar e numa cor.
 
+- Referência do dono: "o bandido que mexeu com a vó errada (historia real)" (canal vitin). História real + bonecos de bloco: vilão confiante, vítima subestimada, virada, e a pessoa verdadeira no fim. Visto só em 3 imagens públicas. Trilha: "Áudio original" do próprio vídeo (voz e música juntas), não reaproveitável; fazer trilha própria.
+
 ## 7. Aprendizados por resultado real
 Nenhum confirmado ainda (precisa repetir em 3 vídeos). Em observação, com 3 vídeos no Instagram:
 - Gancho visual absurdo (cadeira com balões) foi bem menos pulado que gancho de ouvir e fazer conta (apartamento 13 num prédio de 12). [hipótese]
