@@ -1,0 +1,9 @@
+// Capa: Bolota cobrindo a tela, curioso, olhando para quem assiste; o dono ao lado, atrás.
+import * as THREE from "three"; import { NOINK } from "../pisa/ink"; import { luzes } from "./casa"; import { Cao, fazDono, fazQuarto } from "./cao"; import { L, pinta } from "./rosto";
+export const TOTAL = 1, FLASHES: number[] = []; export const cenaEm = () => ({ blur: 6 });
+export class Mundo { root = new THREE.Group(); cao = new Cao(); dono = fazDono(); cv = document.createElement("canvas"); tx: THREE.CanvasTexture;
+  constructor() { luzes(this.root); this.cv.width = this.cv.height = 1024; this.tx = new THREE.CanvasTexture(this.cv); this.tx.colorSpace = THREE.SRGBColorSpace; const contra = new THREE.PointLight("#ffc46a", 16, 8, 1.4); contra.position.set(-1.6, 2.9, -1.2); this.root.add(fazQuarto(), this.cao.root, this.dono.root, contra); }
+  update(_f: number, cam: THREE.PerspectiveCamera, scene: THREE.Scene) { const base = L.confuso;
+    this.cao.root.position.set(-0.03, -0.38, 0.45); this.cao.root.scale.setScalar(1.18); this.cao.pose({ t: 0.3, tilt: 0.16, boca: 0.75, orelha: 0.22, lingua: true }, { ...base, o: 1.12, oa: 0.08, p: 31, b: -0.25, by: 0.5, ba: 0.8, lid: 0, cora: 0.8, px: 0 });
+    this.dono.root.position.set(0.42, 0, -0.1); this.dono.root.scale.setScalar(1.3); this.dono.root.rotation.y = -0.12; this.dono.pose({ tilt: -0.08, bracoL: 0.2, bracoR: 0.2 }); pinta(this.cv.getContext("2d")!, { ...L.susto, px: -0.5, py: 0.3 }, false); this.tx.needsUpdate = true; this.dono.rosto.map = this.tx;
+    cam.position.set(0, 1.7, 4.9); cam.fov = 42; cam.near = 0.15; cam.far = 300; cam.lookAt(0, 1.7, 0); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); cam.layers.enable(NOINK); scene.background = new THREE.Color("#8fd2ea"); scene.fog = null; return new THREE.Vector3(0, 1.3, 1.3); } }

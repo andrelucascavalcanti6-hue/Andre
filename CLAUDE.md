@@ -30,7 +30,7 @@ Commit e push na branch de trabalho da sessão são livres. Pull request, merge 
 - `desenhos/urso-soldado/`: desenho 3D "O Soldado de Quatro Patas", história real do urso Wojtek (usa os bonecos e a lente de `trem-das-criancas`; geração em `render.sh`, legenda em `finalizar.sh`).
 - `desenhos/vo-no-jogo/`: estilo de blocos (Roblox) com bonecos próprios; roteiro "E se seu vô entrasse no seu jogo?" e amostra de visual.
 - `desenhos/ladrao-e-vo/`: estilo de blocos, história inventada "E se um ladrão entrasse na casa da sua vó?"; pronto (rostos em `rosto.ts`, bonecos de `vo-no-jogo`, cenário em `casa.ts`).
-- `desenhos/cachorro-falante/`: estilo de blocos, história inventada "E se o seu cachorro falasse por um dia?"; só roteiro.
+- `desenhos/cachorro-falante/`: estilo de blocos, "E se seu cachorro pudesse falar?", roteiro do dono; capa pronta (personagens em `cao.ts`).
 - `desenhos/ladrao-errado/`: estilo de blocos, história real de Polyana Viana; roteiro e capa (bonecos de `vo-no-jogo`).
 - `desenhos/fazendeiro-corredor/`: só roteiro (Cliff Young).
 - `desenhos/ESTADO.md`: o que está pronto, em andamento e pendente. Ler ao começar uma conversa nova e atualizar ao terminar um trabalho.
