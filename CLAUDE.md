@@ -27,6 +27,8 @@ Commit e push na branch de trabalho da sessão são livres. Pull request, merge 
 - `desenhos/golpe-da-torre/`: desenho 2D "O Golpe da Torre", história real de Victor Lustig (mesmo motor de `loja-do-espelho/desenho.js`; geração em `render.sh`).
 - `desenhos/cadeira-voadora/`: desenho 2D "A Cadeira Voadora", história real de Larry Walters (mesmo motor de `loja-do-espelho/desenho.js`; geração em `render.sh`).
 - `desenhos/trem-das-criancas/`: desenho 3D "Quem Está do Seu Lado?", história real de Nicholas Winton (three.js + Remotion, sobre o projeto da skill `desenho-animado`; geração em `render.sh`).
+- `desenhos/urso-soldado/`: desenho 3D "O Soldado de Quatro Patas", história real do urso Wojtek (usa os bonecos e a lente de `trem-das-criancas`; geração em `render.sh`, legenda em `finalizar.sh`).
+- `desenhos/ESTADO.md`: o que está pronto, em andamento e pendente. Ler ao começar uma conversa nova e atualizar ao terminar um trabalho.
 - `desenhos/INTELIGENCIA.md`: base de conhecimento de retenção e roteiro; `desenhos/medir-ritmo.js` mede o ritmo de um desenho.
 - `instalar-skills.sh` e `preparar-nuvem.sh`: instalação das skills e dos programas de vídeo.
 
@@ -37,3 +39,7 @@ Registre aqui as decisões do dono, com data e motivo, para não rediscuti-las.
 - 2027-01-01: todo roteiro segue `desenhos/INTELIGENCIA.md` e passa pela nota da seção 5 antes da entrega. Vídeo de referência enviado pelo dono recebe engenharia reversa e entra nesse documento: aproveitar técnicas, nunca copiar a história. Motivo: o dono quer retenção, não só visualizações.
 - 2027-01-01: vídeos de 60 a 90 segundos, sem prolongar artificialmente; estrutura, metas de retenção e comparação de resultados em `desenhos/INTELIGENCIA.md`. Motivo: pedido do dono após os primeiros números do Instagram.
 - 2027-01-01: a série se chama "Parece mentira, mas aconteceu"; usar a partir do próximo roteiro (o desenho 3D de Nicholas Winton já estava gravado e fica sem). Motivo: aprovado pelo dono, para dar razão de seguir o canal.
+- 2027-01-01: ElevenLabs com teto de 700 créditos por vídeo; estimar antes, pedir o "sim" do dono e gravar uma vez só. Motivo: o dono está economizando créditos.
+- 2027-01-01: histórias reais, com sentido e que já viralizaram; nada genérico. Motivo: roteiros inventados foram recusados.
+- 2027-01-01: desenhos em 3D a partir de "Quem Está do Seu Lado?". Motivo: pedido do dono naquele vídeo; mantido no do urso.
+- 2027-01-01: voz do Gustavo (`AZftAtDnuzxbjoIJP1c8`, eleven_v4) no vídeo do urso. Motivo: escolha do dono ao comparar com a do Manoel. Não fixa a voz dos próximos.

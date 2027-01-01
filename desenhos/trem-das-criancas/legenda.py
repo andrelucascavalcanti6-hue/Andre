@@ -20,7 +20,7 @@ PlayResY: 1920
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: L,Poppins,104,&H00F0FAFF,&H00F0FAFF,&H00261724,&H80261724,-1,0,0,0,100,100,0,0,1,9,4,2,60,60,400,1
+Style: L,Poppins,146,&H00F0FAFF,&H00F0FAFF,&H00261724,&H80261724,-1,0,0,0,100,100,0,0,1,11,4,2,40,40,385,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
