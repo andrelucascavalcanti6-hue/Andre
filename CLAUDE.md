@@ -28,6 +28,8 @@ Commit e push na branch de trabalho da sessão são livres. Pull request, merge 
 - `desenhos/cadeira-voadora/`: desenho 2D "A Cadeira Voadora", história real de Larry Walters (mesmo motor de `loja-do-espelho/desenho.js`; geração em `render.sh`).
 - `desenhos/trem-das-criancas/`: desenho 3D "Quem Está do Seu Lado?", história real de Nicholas Winton (three.js + Remotion, sobre o projeto da skill `desenho-animado`; geração em `render.sh`).
 - `desenhos/urso-soldado/`: desenho 3D "O Soldado de Quatro Patas", história real do urso Wojtek (usa os bonecos e a lente de `trem-das-criancas`; geração em `render.sh`, legenda em `finalizar.sh`).
+- `desenhos/vo-no-jogo/`: estilo de blocos (Roblox) com bonecos próprios; roteiro "E se seu vô entrasse no seu jogo?" e amostra de visual.
+- `desenhos/fazendeiro-corredor/`: só roteiro (Cliff Young).
 - `desenhos/ESTADO.md`: o que está pronto, em andamento e pendente. Ler ao começar uma conversa nova e atualizar ao terminar um trabalho.
 - `desenhos/INTELIGENCIA.md`: base de conhecimento de retenção e roteiro; `desenhos/medir-ritmo.js` mede o ritmo de um desenho.
 - `instalar-skills.sh` e `preparar-nuvem.sh`: instalação das skills e dos programas de vídeo.
@@ -43,3 +45,6 @@ Registre aqui as decisões do dono, com data e motivo, para não rediscuti-las.
 - 2027-01-01: histórias reais, com sentido e que já viralizaram; nada genérico. Motivo: roteiros inventados foram recusados.
 - 2027-01-01: desenhos em 3D a partir de "Quem Está do Seu Lado?". Motivo: pedido do dono naquele vídeo; mantido no do urso.
 - 2027-01-01: voz do Gustavo (`AZftAtDnuzxbjoIJP1c8`, eleven_v4) no vídeo do urso. Motivo: escolha do dono ao comparar com a do Manoel. Não fixa a voz dos próximos.
+- 2027-01-01: a partir de agora, vídeos no estilo Roblox. Motivo: o dono vê que estão viralizando mais. Bonecos de bloco próprios, feitos por código; sem logotipo nem aparência de parceria oficial.
+- 2027-01-01: vídeo do urso cancelado antes de terminar o render. Motivo: pedido do dono. Nada apagado; não retomar sem novo pedido.
+- 2027-01-01: roteiros devem atrair crianças, meia-idade e idosos. Motivo: pedido do dono.

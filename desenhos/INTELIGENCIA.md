@@ -142,6 +142,17 @@ Aqui tudo vale como [hipótese] até os nossos resultados confirmarem.
 
 Postar mais do mesmo não destrava. Testado primeiro em `urso-soldado`: rosto e título no quadro 0, "Comenta URSO" no fim.
 
+## 6-C. Formato Roblox (diário do canal Vida de Bloco, mesma fonte da 6-B; números relatados pelo autor)
+- Com a mesma edição, as views foram de 8,6 mil a 475 mil: o **tema** decide o alcance. Os 4 Shorts de família somaram 83% das views.
+- Título: uma pessoa da família e um verbo simples. A pergunta do título é a primeira frase falada.
+- Trocar a imagem perto de 13 vezes a cada 10 s (ele trocava 4 antes). Os nossos trocam cerca de 4. Vale corte, zoom e mudança de plano.
+- Tema "você com um poder" alcança menos, mas traz mais inscritos por view.
+- Público principal dele: mulheres de 35 a 44 anos. Ele supõe que as crianças assistem na conta dos pais.
+- YouTube: vídeo declarado "para crianças" perde comentários e anúncio personalizado. [oficial, lido em resumo de busca] A declaração tem de ser verdadeira: avaliar cada vídeo. O "Comenta ..." não funciona nos que forem para crianças.
+- Marca: bonecos próprios, sem logotipo do Roblox e sem parecer oficial.
+- Não copiar os temas dele (mãe, pai, vó escondida); usar a estrutura.
+- Referência do dono: "tudo o que você sonha se torna real - animação roblox" (Levin), 2,58 milhões de views em 2027-01-01. Vídeo não assistido (YouTube pede login): só título, descrição e número.
+
 ## 7. Aprendizados por resultado real
 Nenhum confirmado ainda (precisa repetir em 3 vídeos). Em observação, com 3 vídeos no Instagram:
 - Gancho visual absurdo (cadeira com balões) foi bem menos pulado que gancho de ouvir e fazer conta (apartamento 13 num prédio de 12). [hipótese]
