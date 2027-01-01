@@ -26,9 +26,11 @@ Commit e push na branch de trabalho da sessão são livres. Pull request, merge 
 - `desenhos/velho-do-interfone/`: desenho 2D "O Velho do Interfone" (mesmo motor de desenho de `loja-do-espelho/desenho.js`; geração em `render.sh`).
 - `desenhos/golpe-da-torre/`: desenho 2D "O Golpe da Torre", história real de Victor Lustig (mesmo motor de `loja-do-espelho/desenho.js`; geração em `render.sh`).
 - `desenhos/cadeira-voadora/`: desenho 2D "A Cadeira Voadora", história real de Larry Walters (mesmo motor de `loja-do-espelho/desenho.js`; geração em `render.sh`).
+- `desenhos/INTELIGENCIA.md`: base de conhecimento de retenção e roteiro; `desenhos/medir-ritmo.js` mede o ritmo de um desenho.
 - `instalar-skills.sh` e `preparar-nuvem.sh`: instalação das skills e dos programas de vídeo.
 
 ## Decisões do projeto
 Registre aqui as decisões do dono, com data e motivo, para não rediscuti-las.
 
 - 2026-12-31: ElevenLabs só para as vozes. Imagens, animação, música e efeitos são feitos por código. Motivo: pedido do dono durante a criação de "A Loja do Espelho".
+- 2027-01-01: todo roteiro segue `desenhos/INTELIGENCIA.md` e passa pela nota da seção 5 antes da entrega. Vídeo de referência enviado pelo dono recebe engenharia reversa e entra nesse documento: aproveitar técnicas, nunca copiar a história. Motivo: o dono quer retenção, não só visualizações.
