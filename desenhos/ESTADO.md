@@ -6,10 +6,10 @@ Repositório público: não pôr aqui números do canal nem dados pessoais.
 A Guerra dos Emus · A Loja do Espelho · O Velho do Interfone · O Golpe da Torre · A Cadeira Voadora · Quem Está do Seu Lado? (3D, com legenda)
 
 ## Em andamento
-- **O Soldado de Quatro Patas** (`urso-soldado/`): roteiro aprovado, voz gravada, cenas e trilha prontas, render rodando.
+- **O Soldado de Quatro Patas** (`urso-soldado/`): roteiro aprovado, voz gravada, cenas e trilha prontas, imagem melhorada (pelo, explosões, cenários), rosto e título no quadro 0, "Comenta URSO" no fim; render rodando.
   - Para retomar: `desenhos/urso-soldado/render.sh` (pula os blocos já feitos; os blocos ficam em `saida/`, fora do git, e somem com a máquina).
   - Falta: conferir o vídeo final (som, tela preta, congelamento, fala, legenda) e enviar ao dono.
-  - Postagem: título "O soldado que era um urso 🐻"; legenda "Mande para aquele amigo que nunca largou você."; comentário fixado "Parece mentira, mas aconteceu. Qual história eu conto na próxima?"
+  - Postagem: título "O soldado que era um urso 🐻"; legenda "Mande para aquele amigo que nunca largou você."; comentário fixado "Comenta URSO se você não conhecia essa história 🐻"
 
 ## Depende do dono
 - Gráfico de retenção da Cadeira Voadora e prints de cada vídeo com 24 h e 48 h.

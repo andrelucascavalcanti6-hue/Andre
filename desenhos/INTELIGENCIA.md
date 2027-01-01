@@ -111,6 +111,37 @@ A cada resultado novo: registrar em `resultados.json` (fora do git), rodar `node
 
 Tempo médio é média: não mostra o segundo da queda. Só o gráfico de retenção mostra.
 
+## 6-B. Checklist de postagem (Matheus Celtic, canal Vida de Bloco)
+Fonte: guias "Como postar Shorts feitos com IA" e "Shorts travados em mil views" (matheusceltic.com), enviados pelo dono em 2027-01-01.
+Li os guias em texto do autor; o vídeo em si não pôde ser assistido. Os números são relatados por ele, de um canal só, no YouTube, e ele vende curso.
+Aqui tudo vale como [hipótese] até os nossos resultados confirmarem.
+
+**Antes**
+- Quadro 0 com rosto enchendo a tela, já reagindo, e o título escrito em cima: no feed o vídeo começa tocando, a capa não aparece.
+- Teste da troca: se o vídeo pudesse sair em outro canal sem ninguém notar, é substituível. Personagem, história e roteiro têm de ser nossos.
+- Pedir no fim um comentário de **uma palavra**. Ele relata 2 comentários no primeiro Short e cerca de 2.800 no que pediu "DEZ" (o vídeo também era outro: não prova que foi só o pedido).
+- Nunca "se inscreve" no meio: a curva dele caiu de 72% para perto de 30% em uns 4 s com o pedido na tela.
+- Assunto que qualquer pessoa entende (mãe, pai) foi muito mais longe que termo de nicho.
+
+**Na hora (YouTube, pelo computador)**
+- Título até 50 caracteres, sem hashtag. Ele usa "E se..."; em história real não serve, usar o fato absurdo.
+- Capa própria, sempre com a mesma cara: aparece na aba do canal, na busca e nos sugeridos.
+- Descrição e tags pesam pouco em Short de história (vive do feed); pesam em tutorial (vive da busca).
+- Preencher "Vídeo relacionado". Marcar "Uso de IA" quando a cena, a pessoa ou o som parecer real; ler a pergunta a cada envio.
+- Programar sempre no mesmo horário. Ele não sabe se 8h é o melhor, só que é constante.
+
+**48 horas depois**
+- Meta dele: 75% continuaram assistindo (o melhor deu 82,2%) e duração média perto da duração do vídeo.
+- Achar o segundo exato da queda e tirar o que estava na tela. Não apagar vídeo travado.
+
+| Parou perto de | Leitura dele | Saída |
+|---|---|---|
+| 1 mil | O público de teste não pediu mais | Mudar de verdade o assunto ou o jeito |
+| 10 mil | Só o nicho entende | Mesmo assunto com entrada que todos entendem |
+| 30 mil | Há um vazamento num segundo exato | Achar a queda e cortar o que tem nela |
+
+Postar mais do mesmo não destrava. Testado primeiro em `urso-soldado`: rosto e título no quadro 0, "Comenta URSO" no fim.
+
 ## 7. Aprendizados por resultado real
 Nenhum confirmado ainda (precisa repetir em 3 vídeos). Em observação, com 3 vídeos no Instagram:
 - Gancho visual absurdo (cadeira com balões) foi bem menos pulado que gancho de ouvir e fazer conta (apartamento 13 num prédio de 12). [hipótese]
