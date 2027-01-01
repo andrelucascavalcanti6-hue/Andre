@@ -9,7 +9,7 @@ A Guerra dos Emus · A Loja do Espelho · O Velho do Interfone · O Golpe da Tor
 - **E se seu vô entrasse no seu jogo?** (`vo-no-jogo/`, estilo blocos): roteiro, capa e intro de 11 s sem voz (`render-intro.sh`) prontos; falta o sim do dono e a voz. Depois: cenas completas, trilha, render.
 
 - **E se um ladrão entrasse na casa da sua vó?** (`ladrao-e-vo/`, estilo blocos, inventada): **pronto e entregue** em 2027-01-01 (63,4 s). Gerar: `CENA=cenas ./preparar.sh`, `./render.sh`, `python3 trilha.py`, `./finalizar.sh`. Falta o dono postar e mandar os números.
-- **E se seu cachorro pudesse falar?** (`cachorro-falante/`, estilo blocos): o dono mandou o roteiro completo (emocionante, 24 horas, meia-noite), que substitui os anteriores. `roteiro.json`: N narrador (Gustavo), C cachorro (voz aguda por código), D dono. Capa pronta (`capa.sh`; cachorro, dono e quarto em `cao.ts`). Voz estimada em 721 créditos, acima do teto de 700: falta o sim do dono. Depois: voz, cenas (quarto, café, rua, noite), trilha e render.
+- **E se seu cachorro pudesse falar?** (`cachorro-falante/`, estilo blocos, roteiro do dono): vozes gravadas em 2027-01-01 (728 créditos, aprovados; não regravar), 74,4 s, cenas, trilha e legenda prontas; render em andamento. Gerar: `python3 voz.py`, `CENA=cenas ./preparar.sh`, `./render.sh`, `python3 trilha.py`, `./finalizar.sh`.
 
 ## Parados
 - **O ladrão que escolheu a moça errada** (`ladrao-errado/`, estilo blocos, história real de Polyana Viana): roteiro, capa e 2 cenas de amostra prontos; parado: o dono não quer casos reais. Abrir as fontes de `FATOS.md` antes de gravar.
