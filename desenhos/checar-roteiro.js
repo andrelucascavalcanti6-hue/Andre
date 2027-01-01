@@ -12,6 +12,6 @@ let pior = [0, 0, 0]; [...T, total].forEach((t, i, L) => { const a = i ? L[i - 1
 ok(pior[0] <= 10, `maior trecho sem virada: ${s(pior[0])}, de ${s(pior[1])} a ${s(pior[2])} (máximo 10 s)`);
 const fala = F.reduce((n, f) => n + f.z - f.a, 0) / total; ok(fala >= .8, `fala ocupa ${Math.round(fala * 100)}% do vídeo (mínimo 80%)`);
 const r = palavras.length / total; ok(r >= 2.5, `${r.toFixed(2)} palavras/s (mínimo 2,5; meta 2,8)`);
-ok(total >= 62 && total <= 65, `duração ${s(total)} (62 a 65 s)`);
+ok(total >= 61 && total <= 90, `duração ${s(total)} (61 a 90 s)`);
 if (pior[0] > 10) console.log('\nFrases dentro do buraco:\n' + F.filter(f => f.a > pior[1] && f.a < pior[2]).map(f => `  ${s(f.a)}  ${f.t.join(' ')}`).join('\n'));
 process.exit(erros.length ? 1 : 0);

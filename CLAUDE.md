@@ -35,3 +35,4 @@ Registre aqui as decisões do dono, com data e motivo, para não rediscuti-las.
 
 - 2026-12-31: ElevenLabs só para as vozes. Imagens, animação, música e efeitos são feitos por código. Motivo: pedido do dono durante a criação de "A Loja do Espelho".
 - 2027-01-01: todo roteiro segue `desenhos/INTELIGENCIA.md` e passa pela nota da seção 5 antes da entrega. Vídeo de referência enviado pelo dono recebe engenharia reversa e entra nesse documento: aproveitar técnicas, nunca copiar a história. Motivo: o dono quer retenção, não só visualizações.
+- 2027-01-01: vídeos de 60 a 90 segundos, sem prolongar artificialmente; estrutura, metas de retenção e comparação de resultados em `desenhos/INTELIGENCIA.md`. Motivo: pedido do dono após os primeiros números do Instagram.

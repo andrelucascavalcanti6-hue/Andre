@@ -47,7 +47,7 @@ abstrato; repetição de três com custo crescente; a última cena responde a um
 3. **Cada frase muda a situação.** Se dá para tirar e nada muda, sai.
 4. **Virada a cada 7 a 10 s**, cada uma maior que a anterior.
 5. **Ritmo:** 2,8 a 3,5 palavras/s. Silêncio acima de 0,8 s só uma vez ou duas, e de propósito.
-6. **Duração: 62 a 65 s** (decisão do dono, 2027-01-01: o TikTok só paga vídeo de 1 minuto ou mais, segundo guias; página oficial não confirmada). Preencher com acontecimento, nunca com pausa.
+6. **Duração: 60 a 90 s** (decisão do dono, 2027-01-01; substitui 62 a 65 s). Na prática, nunca abaixo de 61 s, porque o TikTok só paga vídeo de 1 minuto ou mais, segundo guias (página oficial não confirmada). A história decide o tamanho: se não sustenta 90 s com virada a cada 10 s, fica mais curta. Nunca preencher com pausa.
 7. **Final:** responde à pergunta do começo, traz surpresa e termina até 2 s depois da última fala, salvo se houver piada visual.
 8. **Compartilhar:** ter uma frase que a pessoa mandaria para alguém específico.
 9. **História real:** conferir em fontes, dizer o que diverge, não inventar fala como se fosse citação.
@@ -60,9 +60,30 @@ abstrato; repetição de três com custo crescente; a última cena responde a um
 
 Os números das regras 1, 4, 5, 7 e 10 são pontos de partida [hipótese]; ajustar com a retenção real.
 
-## 5. Nota antes de entregar (0 a 2 cada; abaixo de 12, reescrever)
-Gancho · pergunta aberta · escalada · sem frase dispensável · virada imprevisível mas justa · final recompensa · motivo para compartilhar · ritmo.
+## 5. Nota antes de entregar (0 a 2 cada, máximo 18; abaixo de 14, reescrever)
+Gancho · pergunta aberta · escalada · sem frase dispensável · virada imprevisível mas justa · final recompensa · motivo para compartilhar · ritmo · vontade de ver a próxima história.
 A nota é avaliação interna, não previsão de visualizações.
+
+### Estrutura de referência, 60 a 90 s (flexível; pedida pelo dono em 2027-01-01)
+| Trecho | Função | O que não pode faltar |
+|---|---|---|
+| 0–3 s | Captura | Situação absurda ou emocional visível na imagem, sem som |
+| 3–15 s | Conexão | Segunda virada até 8 s; quem é a pessoa e o que ela arrisca, com a ação andando; pergunta sem resposta |
+| 15–35 s | Desenvolvimento | Duas ou três mudanças de situação; responder uma pergunta só depois de abrir outra |
+| 35–55 s | Intensificação | O pior momento: o que parecia resolvido piora |
+| 55–75 s | Revelação | A resposta do começo, vinda de algo que já estava à vista |
+| 75–90 s | Encerramento | Última imagem que responde à primeira; frase para mandar a alguém; assinatura da série |
+Em história de 60 s, encurtar os blocos na proporção. Tensão e alívio se alternam: depois do pior momento, silêncio curto ou humor.
+
+### Por que a atenção fica (princípios para aplicar, não enfeite)
+- **Lacuna de curiosidade:** dar informação suficiente para a pessoa notar o que falta. Pergunta vaga demais não prende.
+- **Pico e fim:** a lembrança pesa mais o momento mais forte e o último. Caprichar na cena mais intensa e na última.
+- **Uma pessoa, não um número:** o público se importa com a Vera antes de se importar com 669 crianças.
+- **Surpresa com coerência:** a virada surpreende e, olhando para trás, estava anunciada.
+São ideias conhecidas da psicologia, anotadas de memória, sem fonte conferida aqui; no canal valem como [hipótese].
+
+### Cena por cena
+Para cada cena escrever: o que muda, qual pergunta fica aberta e o que se entende sem som. Sem resposta para as três, a cena sai.
 
 Antes da nota, marcar as viradas em `viradas.json` e rodar `node desenhos/checar-roteiro.js <pasta>`. Com ERRO, reescrever **antes de gravar a voz**
 (com tempos estimados a 2,8 palavras/s), para não gastar crédito em roteiro com buraco.
@@ -71,6 +92,14 @@ Antes da nota, marcar as viradas em `viradas.json` e rodar `node desenhos/checar
 1. Postar e esperar 48 h. 2. Pedir ao dono: visualizado x deslizado, porcentagem média assistida, gráfico de retenção,
 compartilhamentos, comentários e seguidores ganhos. 3. Achar o segundo de cada queda e a frase/cena que estava na tela.
 4. Mudar **uma** coisa no próximo. 5. Técnica que repete resultado em 3 vídeos vira regra; a que falha em 3, sai.
+
+A cada resultado novo: registrar em `resultados.json` (fora do git), rodar `node desenhos/comparar.js`, comparar com os anteriores
+**na mesma idade de postagem** e atualizar a seção 7. Registrar retenção em 3, 10, 30 e 60 s quando houver gráfico.
+
+### Seguidores
+- Cada vídeo termina como episódio de uma série reconhecível: mesma promessa, mesma assinatura curta no fim.
+- A promessa fica também na bio e no comentário fixado. O pedido de seguir nunca entra antes da revelação.
+- Medir seguidores por mil pessoas alcançadas; com menos de mil pessoas, zero seguidor não prova nada.
 
 ### Como ler o resultado
 | O que aparece | Causa mais provável | O que mudar no próximo |
