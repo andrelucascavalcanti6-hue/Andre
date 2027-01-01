@@ -30,6 +30,7 @@ Commit e push na branch de trabalho da sessão são livres. Pull request, merge 
 - `desenhos/urso-soldado/`: desenho 3D "O Soldado de Quatro Patas", história real do urso Wojtek (usa os bonecos e a lente de `trem-das-criancas`; geração em `render.sh`, legenda em `finalizar.sh`).
 - `desenhos/vo-no-jogo/`: estilo de blocos (Roblox) com bonecos próprios; roteiro "E se seu vô entrasse no seu jogo?" e amostra de visual.
 - `desenhos/ladrao-e-vo/`: estilo de blocos, história inventada "E se um ladrão entrasse na casa da sua vó?"; pronto (rostos em `rosto.ts`, bonecos de `vo-no-jogo`, cenário em `casa.ts`).
+- `desenhos/cachorro-falante/`: estilo de blocos, história inventada "E se o seu cachorro falasse por um dia?"; só roteiro.
 - `desenhos/ladrao-errado/`: estilo de blocos, história real de Polyana Viana; roteiro e capa (bonecos de `vo-no-jogo`).
 - `desenhos/fazendeiro-corredor/`: só roteiro (Cliff Young).
 - `desenhos/ESTADO.md`: o que está pronto, em andamento e pendente. Ler ao começar uma conversa nova e atualizar ao terminar um trabalho.
@@ -53,3 +54,4 @@ Registre aqui as decisões do dono, com data e motivo, para não rediscuti-las.
 - 2027-01-01: o primeiro quadro é a capa: boneco cobrindo a tela, cara de susto, com o nome da história escrito grande. Motivo: pedido do dono, seguindo o vídeo do Matheus Celtic.
 - 2027-01-01: letra dos títulos alta e cheia como nos vídeos antigos (Poppins sem achatar, `ScaleY` 100). Motivo: o dono achou estreita a letra achatada da capa da vó.
 - 2027-01-01: na história da vó, o ladrão tem cara de mau na capa (não de susto) e roupa listrada preta e branca. Motivo: pedido do dono.
+- 2027-01-01: cada vídeo com história e personagens novos (não repetir a vó) e reviravolta no final. Motivo: pedido do dono ao encomendar o roteiro seguinte ao da vó.
