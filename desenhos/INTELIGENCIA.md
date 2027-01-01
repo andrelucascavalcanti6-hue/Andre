@@ -6,6 +6,7 @@ Cada afirmação leva uma etiqueta: **[medido]** saiu de medição nossa; **[ofi
 
 ## 1. O que cada plataforma olha
 - Instagram: tempo assistido, curtidas por alcance e envios por alcance (Mosseri, 2025). [oficial, lido em fonte secundária]
+- Instagram, tela de Insights: taxa de pulados, compartilhamentos, curtidas, salvamentos e reposts, "em ordem de importância para o alcance". [oficial, visto na tela do dono em 2027-01-01]
 - YouTube Shorts: "visualizado x deslizado" e porcentagem média assistida; passa de 100% quando a pessoa reassiste. [oficial]
 - TikTok: dá a cada vídeo uma nota estimando a chance de a pessoa interagir, com base no que ela assiste, curte e compartilha. [oficial, página de transparência]
 - YouTube: "a plateia é o algoritmo"; priorizar a história, não uma duração ideal (Todd Sherman, 2023). [oficial, lido em fonte secundária]
@@ -51,16 +52,39 @@ abstrato; repetição de três com custo crescente; a última cena responde a um
 8. **Compartilhar:** ter uma frase que a pessoa mandaria para alguém específico.
 9. **História real:** conferir em fontes, dizer o que diverge, não inventar fala como se fosse citação.
 
-Os números das regras 1, 4, 5 e 7 são pontos de partida [hipótese]; ajustar com a retenção real.
+10. **Segunda virada até 8 s.** O gancho promete; a história tem que começar a pagar logo. Nada de biografia entre o gancho e a ação.
+11. **Contexto entra com a ação andando:** quem é a pessoa, o plano e os detalhes aparecem durante o perigo, não antes dele.
+12. **Não contar o final antes:** explicar o plano de descida antes da subida tira a tensão.
+13. **O estranho tem que aparecer na imagem**, entendível sem som. Gancho que exige fazer conta ou ouvir a frase toda é fraco.
+14. **Legenda sempre**, para quem assiste sem som.
+
+Os números das regras 1, 4, 5, 7 e 10 são pontos de partida [hipótese]; ajustar com a retenção real.
 
 ## 5. Nota antes de entregar (0 a 2 cada; abaixo de 12, reescrever)
 Gancho · pergunta aberta · escalada · sem frase dispensável · virada imprevisível mas justa · final recompensa · motivo para compartilhar · ritmo.
 A nota é avaliação interna, não previsão de visualizações.
+
+Antes da nota, marcar as viradas em `viradas.json` e rodar `node desenhos/checar-roteiro.js <pasta>`. Com ERRO, reescrever **antes de gravar a voz**
+(com tempos estimados a 2,8 palavras/s), para não gastar crédito em roteiro com buraco.
 
 ## 6. Ciclo de cada vídeo
 1. Postar e esperar 48 h. 2. Pedir ao dono: visualizado x deslizado, porcentagem média assistida, gráfico de retenção,
 compartilhamentos, comentários e seguidores ganhos. 3. Achar o segundo de cada queda e a frase/cena que estava na tela.
 4. Mudar **uma** coisa no próximo. 5. Técnica que repete resultado em 3 vídeos vira regra; a que falha em 3, sai.
 
-## 7. Aprendizados confirmados por resultado real
-Nenhum ainda: faltam os gráficos de retenção.
+### Como ler o resultado
+| O que aparece | Causa mais provável | O que mudar no próximo |
+|---|---|---|
+| Muita gente pula | Gancho fraco | Primeira frase e primeira imagem |
+| Pouca gente pula, tempo médio baixo | O meio não paga o gancho | Trazer a segunda virada para antes dos 8 s |
+| Tempo médio bom, sem compartilhar | Diverte, mas não dá motivo para mandar | Frase final e legenda dirigidas a uma pessoa |
+| Compartilha, mas não segue | Falta promessa de mais | Série com formato reconhecível |
+
+Tempo médio é média: não mostra o segundo da queda. Só o gráfico de retenção mostra.
+
+## 7. Aprendizados por resultado real
+Nenhum confirmado ainda (precisa repetir em 3 vídeos). Em observação, com 3 vídeos no Instagram:
+- Gancho visual absurdo (cadeira com balões) foi bem menos pulado que gancho de ouvir e fazer conta (apartamento 13 num prédio de 12). [hipótese]
+- A Cadeira Voadora: gancho forte e tempo médio baixo. Ficou 18 s sem virada, dos 4 aos 23 s (sonho, profissão, lanche, plano), e explicou a descida antes da subida. [buraco medido; efeito é hipótese]
+- Vídeo pode voltar a crescer depois de horas parado: não apagar cedo. [visto uma vez]
+- Compartilhamento perto de zero nos três: próxima prioridade. [medido]
