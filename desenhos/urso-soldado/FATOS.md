@@ -1,4 +1,5 @@
 # O Soldado de Quatro Patas (Wojtek): roteiro, ainda sem voz nem vídeo
+Voz escolhida pelo dono: Gustavo (`AZftAtDnuzxbjoIJP1c8`, eleven_v4).
 `tempos.json` é estimativa (`estimar.py`); depois da gravação, é refeito pelo tempo real. "Vóitek" é grafia para a voz pronunciar; na legenda, Wojtek.
 
 - Conferido em mais de uma fonte: urso órfão adotado por soldados poloneses; alistado como soldado para contornar a proibição de animais (o navio); virou cabo; emblema com urso e projétil; foi para o zoológico de Edimburgo em 15/11/1947; ex-soldados o visitavam e falavam polonês; morreu em 1963.
