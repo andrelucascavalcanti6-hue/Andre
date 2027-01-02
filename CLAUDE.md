@@ -32,6 +32,7 @@ Commit e push na branch de trabalho da sessão são livres. Pull request, merge 
 - `desenhos/ladrao-e-vo/`: estilo de blocos, história inventada "E se um ladrão entrasse na casa da sua vó?"; pronto (rostos em `rosto.ts`, bonecos de `vo-no-jogo`, cenário em `casa.ts`).
 - `desenhos/cachorro-falante/`: estilo de blocos, "E se seu cachorro pudesse falar?", roteiro do dono; pronto (personagens em `cao.ts`).
 - `desenhos/ladrao-errado/`: estilo de blocos, história real de Polyana Viana; roteiro e capa (bonecos de `vo-no-jogo`).
+- `desenhos/pai-crianca/`: estilo de blocos, história inventada "E se seu pai virasse criança?"; só roteiro.
 - `desenhos/fazendeiro-corredor/`: só roteiro (Cliff Young).
 - `desenhos/ESTADO.md`: o que está pronto, em andamento e pendente. Ler ao começar uma conversa nova e atualizar ao terminar um trabalho.
 - `desenhos/INTELIGENCIA.md`: base de conhecimento de retenção e roteiro; `desenhos/medir-ritmo.js` mede o ritmo de um desenho.
